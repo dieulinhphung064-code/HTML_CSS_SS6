@@ -1,0 +1,126 @@
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5fbff;
+    color: #333;
+}
+
+.header {
+    background-color: #cffff2;
+    padding: 20px;
+    text-align: center;
+}
+
+.header h1 {
+    margin: 0;
+    color: #0b6b5f;
+    font-size: 28px;
+}
+
+.menu {
+    background-color: #e3f2fd; 
+    text-align: center;
+    padding: 12px;
+    border-bottom: 1px solid #d1e9ff;
+}
+
+.menu a {
+    color: #0d47a1; 
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.menu a:hover {
+    color: #ff0000; 
+    text-decoration: underline;
+}
+
+.banner {
+    text-align: center;
+    padding: 10px 0;
+}
+
+.banner img {
+    width: 80%;
+    max-width: 1000px;
+}
+
+.content {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th {
+    background-color: #bbdefb;
+    color: #0d47a1;
+    padding: 12px;
+    border: 1px solid #aaa;
+}
+
+table td {
+    padding: 12px;
+    border: 1px solid #ccc;
+}
+
+.form-container {
+    max-width: 600px; 
+    margin: 40px auto; 
+    padding: 20px;
+    text-align: center; 
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+    margin-top: 15px;
+    color: #0b6b5f;
+    font-size: 18px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; 
+    font-size: 16px;
+    background-color: #fff;
+}
+
+button {
+    background-color: #76b7b2; 
+    color: white;
+    border: none;
+    padding: 12px 40px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 30px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #0b7a6d; 
+}
+
+
+.footer {
+    background-color: #2d5a57;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    margin-top: 50px;
+}
